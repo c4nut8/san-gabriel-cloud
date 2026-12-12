@@ -1,0 +1,25 @@
+{
+  "name": "san-gabriel-salud",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de atenciones del Centro de Salud San Gabriel (Azure App Service + Azure SQL + Blob Storage)",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "DB_DRIVER=sqlite STORAGE_DRIVER=local SEED_DEMO=true node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.5.0",
+    "@azure/storage-blob": "^12.26.0",
+    "applicationinsights": "^3.4.0",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mssql": "^11.0.1",
+    "multer": "^1.4.5-lts.1"
+  }
+}
