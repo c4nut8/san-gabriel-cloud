@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centro de Salud San Gabriel</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Inicio de sesión -->
+  <section id="vista-login" class="login">
+    <form id="form-login" class="tarjeta login-caja">
+      <div class="marca"><span class="cruz">+</span><div><b>San Gabriel</b><small>Centro de Salud</small></div></div>
+      <h1>Iniciar sesión</h1>
+      <label>Usuario<input name="usuario" autocomplete="username" required></label>
+      <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn primario" type="submit">Ingresar</button>
+      <p id="login-error" class="error"></p>
+      <p class="nota">Sistema de gestión de pacientes, citas y atenciones · datos de prueba</p>
+    </form>
+  </section>
+
+  <!-- Aplicación -->
+  <div id="vista-app" class="app oculto">
+    <aside class="lateral">
+      <div class="marca"><span class="cruz">+</span><div><b>San Gabriel</b><small>Centro de Salud</small></div></div>
+      <nav id="menu">
+        <a data-vista="inicio">Inicio</a>
+        <a data-vista="pacientes">Pacientes</a>
+        <a data-vista="citas">Citas</a>
+        <a data-vista="medicos">Médicos y especialidades</a>
+        <a data-vista="admin" data-rol="ADMIN">Usuarios y auditoría</a>
+      </nav>
+      <div class="usuario-caja">
+        <div id="usuario-nombre"></div><small id="usuario-rol"></small>
+        <button id="btn-salir" class="btn enlace">Cerrar sesión</button>
+      </div>
+    </aside>
+    <main id="contenido"></main>
+  </div>
+
+  <dialog id="modal"><div id="modal-cuerpo"></div></dialog>
+  <div id="aviso" class="aviso"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
